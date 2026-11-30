@@ -1,0 +1,23 @@
+# RSS/Atom feeds checked every run. Add any feed URL here (Google Alerts can produce RSS feeds:
+# create an alert, choose "Deliver to: RSS feed", and paste the URL below).
+feeds:
+  - name: INOMICS
+    url: https://inomics.com/rss
+  - name: ReliefWeb Jobs
+    url: https://reliefweb.int/jobs/rss.xml
+    # ReliefWeb is broad humanitarian work; keep only items mentioning these words.
+    keywords: [economist, economics, research, intern, policy, data, finance, analyst]
+
+# Topics for the daily web-search sweep (covers sites that have no RSS feed).
+# Claude searches these and returns currently open postings.
+search_topics:
+  - predoctoral research fellow / predoc positions in economics starting 2027
+  - research assistant positions in economics at universities and research institutes (Europe and US)
+  - World Bank summer internship 2027 and World Bank research department (DEC) positions
+  - IMF Fund Internship Program 2027
+  - OECD internship programme economics
+  - BIS, EBRD, EIB, ADB, UNU-WIDER, UNCTAD research internships 2027
+  - central bank research internships 2027 (OeNB, Bundesbank, Banque de France, Banca d'Italia, DNB, SNB, Bank of England, CBRT)
+  - economic research institute internships (Kiel Institute, ifo, DIW, ZEW, IZA, WIFO, IHS, wiiw, Bruegel, CEPR)
+  - development economics research internships (J-PAL, IPA, IFPRI, IGC)
+  - economics research / strategy summer internships at large banks and asset managers in Europe
