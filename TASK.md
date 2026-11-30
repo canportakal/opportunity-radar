@@ -7,7 +7,8 @@ Recipient (the candidate's own address): canportakal35@gmail.com
 
 ## Steps
 
-1. Setup: `pip install -q -r requirements.txt`
+1. Setup: `python -m pip install -q -r requirements.txt` (use `python -m pip`, not bare `pip`:
+   in this environment `pip` belongs to a different Python version)
 2. Read `config/profile.md` (candidate, priorities, eligibility rules) and `config/sources.yaml`.
 3. RSS: run `python main.py feeds`, then read `work/candidates.json`. Most feed items are noise;
    keep only relevant ones.
