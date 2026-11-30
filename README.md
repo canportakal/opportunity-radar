@@ -1,8 +1,7 @@
 # Opportunity Radar
 
 Every morning: 5 new internships / predocs / RA jobs that fit my profile, sent by email.
-Runs as a Claude Code **scheduled task** on my Claude subscription (no API key needed).
-
+Runs as a Claude Code **scheduled task** on my Claude subscription.
 ## How it works
 
 ```
