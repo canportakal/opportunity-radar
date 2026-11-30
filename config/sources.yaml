@@ -8,6 +8,20 @@ feeds:
     # ReliefWeb is broad humanitarian work; keep only items mentioning these words.
     keywords: [economist, economics, research, intern, policy, data, finance, analyst]
 
+# Listing pages opened directly every run (each lists many postings; checked 30 Nov 2026).
+watch_pages:
+  - https://www.predoc.org/opportunities
+  - https://econjobmarket.org/positions
+  - https://www.nber.org/career-resources/research-assistant-positions-not-nber
+  - https://www.povertyactionlab.org/careers
+  - https://www.poverty-action.org/careers
+  - https://www.hks.harvard.edu/centers/cid/about-cid/jobs-opportunities
+  - https://www.kielinstitut.de/institute/career/job-vacancies/
+  - https://www.diw.de/en/diw_01.c.338474.en/jobs.html
+  - https://www.zew.de/en/career/job-offers
+  - https://www.bruegel.org/careers
+  - https://www.worldbank.org/en/about/careers/programs-and-internships/internship
+
 # Topics for the daily web-search sweep (covers sites that have no RSS feed).
 # Claude searches these and returns currently open postings.
 search_topics:

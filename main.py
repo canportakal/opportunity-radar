@@ -28,7 +28,7 @@ def cmd_feeds() -> int:
 
 
 def load_picks(path: str) -> list[dict]:
-    picks = json.loads(Path(path).read_text())[:5]
+    picks = json.loads(Path(path).read_text())[:8]
     for p in picks:
         missing = REQUIRED - p.keys()
         if missing:

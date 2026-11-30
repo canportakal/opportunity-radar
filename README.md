@@ -1,12 +1,12 @@
 # Opportunity Radar
 
-Every morning: 5 new internships / predocs / RA jobs that fit my profile, sent by email.
+Every morning: 8 new internships / predocs / RA jobs that fit my profile, sent by email.
 Runs as a Claude Code **scheduled task** on my Claude subscription.
 ## How it works
 
 ```
 RSS feeds (main.py feeds) ─┐
-                           ├─> Claude picks top 5 ─> main.py prepare ─> Gmail
+                           ├─> Claude picks top 8 ─> main.py prepare ─> Gmail
 Claude web search ─────────┘   (config/profile.md)    (main.py mark-sent → state/seen.json)
 ```
 
